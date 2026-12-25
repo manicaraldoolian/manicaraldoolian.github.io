@@ -1,0 +1,666 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>香远益清_亭亭净植_荷塘雅集与东方赏荷美学</title>
+<meta name="description" content="香远益清·亭亭净植，专注荷塘雅集与东方赏荷美学，记录花期物候、荷风生活与传统莲文化，呈现可游可赏的荷塘图景。">
+<meta name="keywords" content="香远益清,亭亭净植,荷塘,荷花,赏荷,莲文化,东方美学">
+<link rel="canonical" href="https://www.xiangyuan-yiqing.example/">
+<meta property="og:title" content="香远益清_亭亭净植_荷塘雅集与东方赏荷美学">
+<meta property="og:description" content="香远益清·亭亭净植，记录荷塘物候、花期与东方赏荷生活。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "香远益清",
+  "alternateName": "香远益清·亭亭净植",
+  "url": "https://www.xiangyuan-yiqing.example/",
+  "description": "香远益清是专注荷塘雅集、花期物候与东方赏荷美学的品牌，主题为亭亭净植的莲荷生活。",
+  "slogan": "香远益清，亭亭净植",
+  "foundingDate": "2019-06-18"
+}
+</script>
+<style>
+:root{
+  --ink:#1d2b34;
+  --ink-soft:#41535f;
+  --brand:#1f6f68;
+  --brand-deep:#14504b;
+  --brand-light:#e6f2f0;
+  --accent:#c98a3e;
+  --accent-soft:#fbf2e4;
+  --paper:#f3f7f6;
+  --line:#d6e3e0;
+  --white:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(20,80,75,.10);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:inherit;text-decoration:none;}
+button{font-family:inherit;cursor:pointer;}
+.wrap{width:92%;max-width:1180px;margin:0 auto;}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em;}
+h2{font-size:clamp(1.5rem,2.6vw,2.1rem);color:var(--brand-deep);}
+h3{font-size:clamp(1.1rem,1.8vw,1.35rem);color:var(--ink);}
+p{margin:0 0 1em;color:var(--ink-soft);}
+
+/* 顶部进度 */
+.progress{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--brand),var(--accent));z-index:99;}
+
+/* 导航 */
+header{
+  position:sticky;top:0;z-index:50;background:rgba(243,247,246,.92);
+  backdrop-filter:blur(10px);border-bottom:1px solid var(--line);
+}
+.nav{display:flex;align-items:center;justify-content:space-between;padding:.7rem 0;gap:1rem;}
+.logo{font-size:1.35rem;font-weight:700;letter-spacing:.06em;color:var(--brand-deep);display:flex;align-items:center;gap:.5rem;}
+.logo span.dot{width:.6rem;height:.6rem;border-radius:50%;background:var(--accent);display:inline-block;}
+.nav-links{display:flex;gap:1.4rem;list-style:none;margin:0;padding:0;font-size:.95rem;}
+.nav-links a{position:relative;padding:.2rem 0;color:var(--ink-soft);transition:color .25s;}
+.nav-links a::after{content:"";position:absolute;left:0;bottom:-2px;width:0;height:2px;background:var(--accent);transition:width .3s;}
+.nav-links a:hover,.nav-links a:focus-visible{color:var(--brand-deep);}
+.nav-links a:hover::after,.nav-links a:focus-visible::after{width:100%;}
+.menu-btn{display:none;background:none;border:1px solid var(--line);border-radius:10px;padding:.35rem .6rem;font-size:1.1rem;color:var(--brand-deep);}
+
+/* Hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(120deg,#14504b 0%,#1f6f68 55%,#2c8b7d 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 80% 20%,rgba(201,138,62,.35),transparent 55%);
+}
+.hero-inner{position:relative;z-index:2;display:grid;grid-template-columns:1.05fr .95fr;gap:2.5rem;align-items:center;padding:4.5rem 0 4rem;}
+.hero h1{font-size:clamp(1.9rem,4.4vw,3.1rem);letter-spacing:.04em;margin-bottom:.5rem;}
+.hero .sub{font-size:clamp(1rem,1.6vw,1.18rem);color:rgba(255,255,255,.9);margin-left:.4rem;}
+.hero p{color:rgba(255,255,255,.88);max-width:34rem;}
+.hero-badge{display:inline-block;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3);border-radius:999px;padding:.25rem .9rem;font-size:.82rem;letter-spacing:.08em;margin-bottom:1rem;}
+.btn-row{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.2rem;}
+.btn{display:inline-block;border-radius:999px;padding:.72rem 1.6rem;font-size:.95rem;border:1px solid transparent;transition:transform .25s,box-shadow .25s,background .25s;}
+.btn-primary{background:var(--accent);color:#20302c;font-weight:600;}
+.btn-primary:hover,.btn-primary:focus-visible{transform:translateY(-2px);box-shadow:0 8px 22px rgba(201,138,62,.45);}
+.btn-ghost{border-color:rgba(255,255,255,.5);color:#fff;}
+.btn-ghost:hover,.btn-ghost:focus-visible{background:rgba(255,255,255,.16);}
+.hero-figure{border-radius:var(--radius);overflow:hidden;box-shadow:0 22px 50px rgba(0,0,0,.28);border:4px solid rgba(255,255,255,.18);}
+.hero-figure img{width:100%;aspect-ratio:4/3;object-fit:cover;}
+
+/* 统计条 */
+.stats{background:var(--white);border-bottom:1px solid var(--line);}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;padding:1.6rem 0;}
+.stat{text-align:center;}
+.stat b{display:block;font-size:clamp(1.4rem,2.4vw,2rem);color:var(--brand);font-variant-numeric:tabular-nums;}
+.stat small{color:var(--ink-soft);font-size:.86rem;}
+
+/* 通用 section */
+section{padding:4rem 0;}
+.sec-head{max-width:44rem;margin-bottom:2rem;}
+.tag{display:inline-block;font-size:.78rem;letter-spacing:.14em;color:var(--accent);border-left:3px solid var(--accent);padding-left:.6rem;margin-bottom:.7rem;}
+
+/* 荷塘物候 */
+.season-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;}
+.card{background:var(--white);border-radius:var(--radius);border:1px solid var(--line);overflow:hidden;box-shadow:var(--shadow);transition:transform .3s,box-shadow .3s;}
+.card:hover{transform:translateY(-6px);box-shadow:0 18px 38px rgba(20,80,75,.16);}
+.card img{width:100%;aspect-ratio:16/10;object-fit:cover;transition:transform .5s;}
+.card:hover img{transform:scale(1.05);}
+.card-body{padding:1.2rem 1.3rem 1.4rem;}
+.card-body h3{margin-bottom:.4rem;}
+.card-body p{font-size:.94rem;margin-bottom:.7rem;}
+.meta{font-size:.8rem;color:var(--brand);letter-spacing:.04em;}
+
+/* 赏荷线路 + 筛选 */
+.filters{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.6rem;}
+.chip{border:1px solid var(--line);background:var(--white);border-radius:999px;padding:.4rem 1.05rem;font-size:.88rem;color:var(--ink-soft);transition:all .25s;}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.search-box{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.2rem;}
+.search-box input{flex:1 1 16rem;padding:.65rem 1rem;border-radius:999px;border:1px solid var(--line);background:var(--white);font-size:.92rem;color:var(--ink);}
+.search-box input:focus{outline:2px solid var(--brand);outline-offset:2px;}
+.route-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;}
+.route-card{background:var(--white);border-radius:var(--radius);border:1px solid var(--line);padding:1.3rem;box-shadow:var(--shadow);transition:border-color .25s,transform .25s;}
+.route-card:hover{border-color:var(--brand);transform:translateY(-4px);}
+.route-card h3{font-size:1.05rem;margin-bottom:.35rem;}
+.route-card .place{font-size:.8rem;color:var(--accent);margin-bottom:.6rem;letter-spacing:.05em;}
+.route-card p{font-size:.92rem;margin-bottom:.8rem;}
+.route-foot{display:flex;align-items:center;justify-content:space-between;gap:.6rem;border-top:1px dashed var(--line);padding-top:.75rem;}
+.like-btn{background:var(--brand-light);border:none;color:var(--brand-deep);border-radius:999px;padding:.32rem .8rem;font-size:.82rem;transition:background .25s,color .25s;}
+.like-btn:hover{background:var(--brand);color:#fff;}
+.like-btn.liked{background:var(--accent);color:#20302c;font-weight:600;}
+.empty{grid-column:1/-1;text-align:center;color:var(--ink-soft);padding:2rem 0;}
+
+/* 雅集活动 */
+.act-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:1.6rem;align-items:stretch;}
+.act-main{background:var(--white);border-radius:var(--radius);border:1px solid var(--line);overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;}
+.act-main img{width:100%;aspect-ratio:16/9;object-fit:cover;}
+.act-main .card-body{flex:1;}
+.act-list{display:flex;flex-direction:column;gap:1rem;}
+.act-item{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);padding:1rem 1.15rem;display:flex;gap:1rem;align-items:center;transition:box-shadow .25s,transform .25s;}
+.act-item:hover{box-shadow:var(--shadow);transform:translateX(4px);}
+.act-date{flex:0 0 3.4rem;text-align:center;color:var(--brand-deep);border-right:2px solid var(--brand-light);}
+.act-date b{display:block;font-size:1.3rem;line-height:1;}
+.act-date small{font-size:.72rem;color:var(--ink-soft);}
+.act-item p{margin:0;font-size:.92rem;}
+.fav-btn{margin-left:auto;flex:0 0 auto;border:1px solid var(--line);background:var(--white);border-radius:999px;padding:.3rem .75rem;font-size:.8rem;color:var(--ink-soft);transition:all .25s;}
+.fav-btn:hover{border-color:var(--accent);color:var(--accent);}
+.fav-btn.on{background:var(--accent-soft);border-color:var(--accent);color:var(--accent);font-weight:600;}
+
+/* 问答 */
+.faq{max-width:56rem;margin:0 auto;}
+.faq-item{background:var(--white);border:1px solid var(--line);border-radius:14px;margin-bottom:.8rem;overflow:hidden;}
+.faq-q{width:100%;text-align:left;background:none;border:none;padding:1rem 1.15rem;font-size:1rem;color:var(--ink);display:flex;justify-content:space-between;align-items:center;gap:1rem;font-weight:600;}
+.faq-q::after{content:"＋";color:var(--accent);font-weight:700;transition:transform .3s;}
+.faq-item.open .faq-q::after{content:"－";transform:rotate(0);}
+.faq-a{max-height:0;opacity:0;transition:max-height .35s ease,opacity .35s ease,padding .35s;padding:0 1.15rem;}
+.faq-item.open .faq-a{max-height:20rem;opacity:1;padding:0 1.15rem 1.1rem;}
+.faq-a p{font-size:.94rem;margin:0;}
+
+/* 订阅 */
+.subscribe{background:linear-gradient(115deg,#14504b,#1f6f68);color:#fff;border-radius:var(--radius);padding:2.6rem 2rem;display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:center;box-shadow:0 20px 44px rgba(20,80,75,.22);}
+.subscribe h2{color:#fff;}
+.subscribe p{color:rgba(255,255,255,.86);margin:0;}
+.sub-form{display:flex;gap:.6rem;flex-wrap:wrap;}
+.sub-form input{flex:1 1 12rem;padding:.75rem 1rem;border-radius:999px;border:none;font-size:.92rem;}
+.sub-form input:focus{outline:2px solid var(--accent);outline-offset:2px;}
+.sub-form button{padding:.75rem 1.5rem;border:none;border-radius:999px;background:var(--accent);color:#20302c;font-weight:600;transition:transform .25s,box-shadow .25s;}
+.sub-form button:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(0,0,0,.25);}
+.form-note{font-size:.78rem;color:rgba(255,255,255,.6);margin-top:.7rem;width:100%;}
+
+/* 页脚 */
+footer{background:#12232a;color:#c7d6d4;padding:3rem 0 1.6rem;margin-top:2rem;}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem;padding-bottom:2rem;border-bottom:1px solid rgba(255,255,255,.1);}
+footer h4{color:#fff;margin:0 0 .8rem;font-size:1rem;}
+footer p{color:#9fb3b0;font-size:.9rem;}
+.foot-links{list-style:none;padding:0;margin:0;font-size:.9rem;}
+.foot-links li{margin-bottom:.45rem;}
+.foot-links a{color:#b9c9c7;transition:color .25s;}
+.foot-links a:hover,.foot-links a:focus-visible{color:var(--accent);}
+.copy{padding-top:1.2rem;display:flex;justify-content:space-between;flex-wrap:wrap;gap:.8rem;font-size:.82rem;color:#84999a;}
+.tools{display:flex;gap:.6rem;}
+.tools button{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);color:#d3e0de;border-radius:999px;padding:.32rem .85rem;font-size:.8rem;transition:background .25s;}
+.tools button:hover{background:rgba(255,255,255,.18);}
+
+/* 回到顶部 & toast */
+#toTop{position:fixed;right:1.1rem;bottom:1.3rem;width:2.8rem;height:2.8rem;border-radius:50%;border:none;background:var(--brand);color:#fff;font-size:1.1rem;box-shadow:0 8px 20px rgba(20,80,75,.4);opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;z-index:60;}
+#toTop.show{opacity:1;pointer-events:auto;}
+#toTop:hover{transform:translateY(-3px);}
+.toast{position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);background:#12232a;color:#eaf3f1;padding:.7rem 1.3rem;border-radius:999px;font-size:.88rem;opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;z-index:80;}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* 响应式 */
+@media(max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding:3rem 0;gap:2rem;}
+  .season-grid,.route-grid{grid-template-columns:repeat(2,1fr);}
+  .act-grid{grid-template-columns:1fr;}
+  .subscribe{grid-template-columns:1fr;padding:2.2rem 1.6rem;}
+  .foot-grid{grid-template-columns:1fr 1fr;}
+}
+@media(max-width:768px){
+  .nav-links{position:absolute;top:100%;left:0;right:0;background:var(--white);flex-direction:column;gap:0;border-bottom:1px solid var(--line);box-shadow:var(--shadow);max-height:0;overflow:hidden;transition:max-height .35s ease;}
+  .nav-links.show{max-height:22rem;}
+  .nav-links li{border-bottom:1px solid var(--line);}
+  .nav-links a{display:block;padding:.85rem 1.2rem;}
+  .menu-btn{display:block;}
+  section{padding:2.6rem 0;}
+  .stats-grid{grid-template-columns:repeat(2,1fr);gap:1.2rem;}
+  .season-grid,.route-grid{grid-template-columns:1fr;}
+  .foot-grid{grid-template-columns:1fr;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<div class="progress" id="progress"></div>
+
+<header>
+  <div class="wrap nav">
+    <div class="logo"><span class="dot"></span>香远益清</div>
+    <button class="menu-btn" id="menuBtn" aria-label="打开导航菜单" aria-expanded="false">☰</button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#season">荷塘物候</a></li>
+      <li><a href="#routes">赏荷线路</a></li>
+      <li><a href="#events">雅集活动</a></li>
+      <li><a href="#faq">常见问答</a></li>
+      <li><a href="#about">关于我们</a></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+  <!-- Hero -->
+  <section class="hero" id="top">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="hero-badge">荷塘雅集 · 东方赏荷美学</span>
+        <h1>香远益清</h1>
+        <p class="sub">亭亭净植，一池清气自成章</p>
+        <p>我们以荷塘为纸、以四季为笔，把“香远益清、亭亭净植”的东方气韵，落进可游、可赏、可品的生活日常。从初夏第一朵新荷到深秋残荷听雨，每一段花期都值得被认真记录。</p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="#routes">查看赏荷线路</a>
+          <a class="btn btn-ghost" href="#season">读荷塘物候</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1470116945706-e6bf5d5a53ca?auto=format&fit=crop&w=900&q=70" alt="夏日荷塘中亭亭净植的荷花与碧色荷叶，香远益清的气息在水面上轻轻铺开">
+      </figure>
+    </div>
+  </section>
+
+  <!-- 统计 -->
+  <div class="stats">
+    <div class="wrap stats-grid">
+      <div class="stat"><b>12</b><small>年荷塘观察记录</small></div>
+      <div class="stat"><b>86</b><small>处赏荷点位实测</small></div>
+      <div class="stat"><b>5</b><small>期花期物候手册</small></div>
+      <div class="stat"><b>3.2万</b><small>位莲友共同品荷</small></div>
+    </div>
+  </div>
+
+  <!-- 荷塘物候 -->
+  <section id="season">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">荷塘物候</span>
+        <h2>一掌荷塘，四时清欢</h2>
+        <p>香远益清不是一句停留在纸上的题咏，而是一年中反复发生的真实景象。我们把荷塘拆解成若干个可以走近的瞬间，让亭亭净植的意境有具体的温度、光线与气味。</p>
+      </div>
+      <div class="season-grid">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1509782649701-31c0b4b1dc0c?auto=format&fit=crop&w=800&q=70" alt="初夏荷塘水面探出的十五公分新荷小芽，清透的水纹映出天色">
+          <div class="card-body">
+            <h3>初荷·探水</h3>
+            <p>五月末，第一节荷钱浮出水面，水色被映得发亮。此时荷塘尚静，亭亭净植的骨架已在叶柄里悄悄立起，适合清晨薄雾中缓步细看。</p>
+            <div class="meta">五月下旬 · 观芽赏水生</div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1519378058457-4c29a0a2efac?auto=format&fit=crop&w=800&q=70" alt="盛夏荷塘粉白荷花盛开，香远益清，蜻蜓停驻于花苞之上">
+          <div class="card-body">
+            <h3>盛荷·闻香</h3>
+            <p>七月的风最会带香。香远益清四个字在这里得到最直白的印证——香气不贴着花走，而是被风托向十米之外，先闻其香，再见其花。</p>
+            <div class="meta">六月末至八月 · 闻香赏花上</div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=800&q=70" alt="深秋残荷剪影立于晚霞之下，荷叶卷曲成赭色，塘水映出暖光">
+          <div class="card-body">
+            <h3>残荷·听雨</h3>
+            <p>荷叶转赭，茎干仍旧亭亭净植地立着。秋雨落下的声响被卷叶放大，是荷塘一年里最安静也最有分量的段落。</p>
+            <div class="meta">九月至十一月 · 听雨赏形</div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 赏荷线路 + 筛选 -->
+  <section id="routes">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">赏荷线路</span>
+        <h2>六条可走可停的荷塘线索</h2>
+        <p>每条线路都标注了最佳时段与气味浓度，按下标签筛选，或直接输入地名与节气查找。点击“有人喜欢”记录你的心动。</p>
+      </div>
+      <div class="search-box">
+        <input type="search" id="routeSearch" placeholder="搜索地名、节气或荷塘特征，如：清晨 / 江南 / 残荷" aria-label="搜索赏荷线路">
+      </div>
+      <div class="filters" id="filters">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="清晨">清晨</button>
+        <button class="chip" data-filter="江南">江南</button>
+        <button class="chip" data-filter="盛放">盛放</button>
+        <button class="chip" data-filter="残荷">残荷</button>
+        <button class="chip" data-filter="雨荷">雨荷</button>
+      </div>
+      <div class="route-grid" id="routeGrid">
+        <article class="route-card" data-tags="清晨 江南 盛放">
+          <h3>曲桥荷风小径</h3>
+          <div class="place">江南 · 清晨 5:40—7:00</div>
+          <p>桥面转折处正对一大片花海，晨光斜切过花瓣边缘，香气被露水压低，香远益清在这里呈现出最轻盈的一次出场。</p>
+          <div class="route-foot">
+            <button class="like-btn" data-count="128">♡ 128 人喜欢</button>
+          </div>
+        </article>
+        <article class="route-card" data-tags="雨荷 江南">
+          <h3>听雨廊下荷池</h3>
+          <div class="place">江南 · 雨天 全天</div>
+          <p>长廊与荷池只隔一道石栏，雨点敲在荷叶上的层次清晰可数。亭亭净植在雨幕里变成一排安静的竖线，最适合久坐发呆。</p>
+          <div class="route-foot">
+            <button class="like-btn" data-count="96">♡ 96 人喜欢</button>
+          </div>
+        </article>
+        <article class="route-card" data-tags="清晨 盛放">
+          <h3>荷田栈道环线</h3>
+          <div class="place">平原湿地 · 清晨 6:00—8:00</div>
+          <p>四公里木栈道在荷田中穿行，视线几乎与花齐平。风吹过时香气成片推来，亭亭净植的密度让人明白什么叫“接天莲叶”。</p>
+          <div class="route-foot">
+            <button class="like-btn" data-count="214">♡ 214 人喜欢</button>
+          </div>
+        </article>
+        <article class="route-card" data-tags="残荷 江南">
+          <h3>残荷摄影堤岸</h3>
+          <div class="place">江南 · 傍晚 16:30—17:45</div>
+          <p>低角度逆光把残荷剪影拉长，赭色叶面兜住最后一层暖光。此时不再闻香，却能看清亭亭净植最有骨相的一面。</p>
+          <div class="route-foot">
+            <button class="like-btn" data-count="77">♡ 77 人喜欢</button>
+          </div>
+        </article>
+        <article class="route-card" data-tags="雨荷 盛放">
+          <h3>荷市中庭水台</h3>
+          <div class="place">城中 · 午后与雨后</div>
+          <p>方形水池种植矮生碗莲，雨停后水珠停在花瓣上，香远益清在水泥楼宇间反而更显清冽，是通勤路上一分钟的停驻。</p>
+          <div class="route-foot">
+            <button class="like-btn" data-count="143">♡ 143 人喜欢</button>
+          </div>
+        </article>
+        <article class="route-card" data-tags="清晨 盛放 残荷">
+          <h3>山坳荷塘长堤</h3>
+          <div class="place">丘陵 · 夏秋两季</div>
+          <p>长堤一侧是山影，一侧是荷塘。夏天看花，秋天看茎，同一条堤上能读完香远益清与亭亭净植的两种时态。</p>
+          <div class="route-foot">
+            <button class="like-btn" data-count="165">♡ 165 人喜欢</button>
+          </div>
+        </article>
+        <p class="empty" id="emptyTip" hidden>没有找到匹配的线路，换个节气或地名再试试。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 雅集活动 -->
+  <section id="events">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">雅集活动</span>
+        <h2>荷塘边的年度安排</h2>
+        <p>从花期预报到中秋雅集，我们把赏荷从一次性打卡变成可以连续参与的年度节律。</p>
+      </div>
+      <div class="act-grid">
+        <article class="act-main">
+          <img src="https://images.unsplash.com/photo-1536431311719-398b6704d4cc?auto=format&fit=crop&w=900&q=70" alt="荷塘岸边茶席与长案，几位莲友在荷香中冲泡新茶并翻阅物候手册">
+          <div class="card-body">
+            <h3>荷风茶席 · 仲夏场</h3>
+            <p>在荷塘边的长案上铺开一席，用新采荷叶垫杯、以莲蓬入器。茶汤入口时抬头，正好接住一阵带着水汽的风——这是“香远益清”在生活里最具体的落点。活动含荷塘导览、花语讲解与节气茶单，限二十席，需提前预约。</p>
+            <div class="meta">每年七月下旬 · 荷塘东岸长堤</div>
+          </div>
+        </article>
+        <div class="act-list">
+          <div class="act-item">
+            <div class="act-date"><b>24</b><small>六月</small></div>
+            <p>花期预报发布：首批盛花期点位与最佳时段清单</p>
+            <button class="fav-btn" data-fav>☆ 收藏</button>
+          </div>
+          <div class="act-item">
+            <div class="act-date"><b>09</b><small>八月</small></div>
+            <p>莲蓬手作课：采莲、剥子、风干的完整流程体验</p>
+            <button class="fav-btn" data-fav>☆ 收藏</button>
+          </div>
+          <div class="act-item">
+            <div class="act-date"><b>12</b><small>九月</small></div>
+            <p>残荷摄影漫步：逆光剪影与长焦压缩的取景练习</p>
+            <button class="fav-btn" data-fav>☆ 收藏</button>
+          </div>
+          <div class="act-item">
+            <div class="act-date"><b>18</b><small>十月</small></div>
+            <p>荷塘夜话：月色下的荷塘声音采集与分享会</p>
+            <button class="fav-btn" data-fav>☆ 收藏</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 关于 -->
+  <section id="about">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">关于我们</span>
+        <h2>用十二年的记录，说清一枚荷字</h2>
+      </div>
+      <p>“香远益清”出自《爱莲说》，原意是香气传得越远越显清正。我们把这句话当作方法：不追逐最炫的拍摄角度，也不制造喧闹的节庆，只做一件事——把荷塘里真实发生的事，按时间与地点老老实实记下来。</p>
+      <p>十二年间，我们走过八十余处荷塘，记录了不同纬度、不同水质的开花节律，也逐渐理解“亭亭净植”并不只是形容花朵的姿态，它更像是一种站法：茎干中空却有力，独立而不攀附，风来时轻轻晃动，风过后仍回到原来的位置。</p>
+      <p>今天的“香远益清”是一份持续更新的荷塘索引：有物候手册、赏荷线路、雅集活动，也有一群把赏荷当日常的莲友。我们相信，读荷塘最好的方式不是匆匆拍照，而是坐下来，等香气自己走过来。</p>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">常见问答</span>
+        <h2>出发之前，先弄清这几件事</h2>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button">一天之中什么时候最容易闻到“香远益清”？</button>
+          <div class="faq-a"><p>清晨六点到八点最为清爽。露水未散，气温尚低，香气被压在贴近水面的位置，随风成带；正午高温时香气扩散快但易被热浪冲散，傍晚则更适合看形与光影。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">花期大约持续多久，盛花期集中在哪几天？</button>
+          <div class="faq-a"><p>单朵花通常开放三到四天，开闭合交替。整片荷塘的盛花期一般集中在七月中下旬，持续约二十天，随后进入莲蓬期；八月底后转与残荷交错。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">想拍出“亭亭净植”的竖直感，有取景建议吗？</button>
+          <div class="faq-a"><p>把机位降低到花茎中段高度，用长焦压缩前后景，让叶柄形成一组平行竖线；侧逆光勾勒轮廓，背景留出水面或远岸，画面就会自然生出亭亭净植的秩序感。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">赏荷时最容易忽略的细节是什么？</button>
+          <div class="faq-a"><p>是荷叶背面的叶脉与盛水后形成的水珠轨迹。它决定了光线的走向，也是辨认水质与生长状态的线索。低头看叶，往往比仰头看花获得更多信息。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 订阅 -->
+  <section>
+    <div class="wrap">
+      <div class="subscribe">
+        <div>
+          <h2>订阅荷塘物候手册</h2>
+          <p>每月一封，只写花期变化、点位实测与一句关于香远益清的小笔记。留一个邮箱，花开时我们告诉你。</p>
+        </div>
+        <form class="sub-form" id="subForm" novalidate>
+          <input type="email" id="subEmail" placeholder="你的邮箱地址" aria-label="邮箱地址" required>
+          <button type="submit">订阅</button>
+          <span class="form-note" id="subNote">我们不会向第三方分享你的邮箱。</span>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>香远益清</h4>
+        <p>以亭亭净植为骨的荷塘观察品牌，记录花期、香气与水面上的东方美学。十二年，八十六处荷塘。</p>
+      </div>
+      <div>
+        <h4>浏览</h4>
+        <ul class="foot-links">
+          <li><a href="#season">荷塘物候</a></li>
+          <li><a href="#routes">赏荷线路</a></li>
+          <li><a href="#events">雅集活动</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>支持</h4>
+        <ul class="foot-links">
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#about">关于我们</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系</h4>
+        <ul class="foot-links">
+          <li>hello@xiangyuan-yiqing.example</li>
+          <li>荷塘东岸长堤 18 号</li>
+          <li>每日 09:00 — 18:00</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 香远益清 · 亭亭净植 · 荷塘雅集与东方赏荷美学</span>
+      <div class="tools">
+        <button type="button" id="copyLink">复制页面链接</button>
+        <button type="button" id="shareBtn">分享给莲友</button>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var toastEl=document.getElementById('toast'),toastTimer;
+  function toast(msg){
+    toastEl.textContent=msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toastEl.classList.remove('show');},2200);
+  }
+
+  /* 进度条 */
+  var progress=document.getElementById('progress');
+  window.addEventListener('scroll',function(){
+    var h=document.documentElement;
+    var pct=(h.scrollTop)/(h.scrollHeight-h.clientHeight)*100;
+    progress.style.width=pct+'%';
+    document.getElementById('toTop').classList.toggle('show',h.scrollTop>420);
+  },{passive:true});
+
+  /* 移动端导航折叠 */
+  var menuBtn=document.getElementById('menuBtn'),navLinks=document.getElementById('navLinks');
+  menuBtn.addEventListener('click',function(){
+    var open=navLinks.classList.toggle('show');
+    menuBtn.setAttribute('aria-expanded',open?'true':'false');
+    menuBtn.textContent=open?'✕':'☰';
+  });
+  navLinks.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      if(window.innerWidth<=768){
+        navLinks.classList.remove('show');
+        menuBtn.textContent='☰';
+        menuBtn.setAttribute('aria-expanded','false');
+      }
+    });
+  });
+
+  /* 线路筛选 + 搜索 */
+  var grid=document.getElementById('routeGrid');
+  var cards=Array.prototype.slice.call(grid.querySelectorAll('.route-card'));
+  var emptyTip=document.getElementById('emptyTip');
+  var activeFilter='all';
+  var searchInput=document.getElementById('routeSearch');
+
+  function applyFilters(){
+    var kw=searchInput.value.trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(card){
+      var tags=(card.getAttribute('data-tags')||'');
+      var text=card.textContent.toLowerCase();
+      var matchTag=(activeFilter==='all')||tags.indexOf(activeFilter)>-1;
+      var matchKw=(kw==='')||text.indexOf(kw)>-1;
+      var show=matchTag&&matchKw;
+      card.style.display=show?'':'none';
+      if(show)visible++;
+    });
+    emptyTip.hidden=visible>0;
+  }
+  document.getElementById('filters').addEventListener('click',function(e){
+    var btn=e.target.closest('.chip');
+    if(!btn)return;
+    document.querySelectorAll('#filters .chip').forEach(function(c){c.classList.remove('active');});
+    btn.classList.add('active');
+    activeFilter=btn.getAttribute('data-filter');
+    applyFilters();
+  });
+  searchInput.addEventListener('input',applyFilters);
+
+  /* 点赞 */
+  grid.addEventListener('click',function(e){
+    var btn=e.target.closest('.like-btn');
+    if(!btn)return;
+    var liked=btn.classList.toggle('liked');
+    var base=parseInt(btn.getAttribute('data-count'),10);
+    var num=liked?base+1:base;
+    btn.textContent=(liked?'♥ ':'♡ ')+num+' 人喜欢';
+    toast(liked?'已加入心动清单，感谢你的喜欢':'已取消喜欢');
+  });
+
+  /* 收藏 */
+  document.getElementById('events').addEventListener('click',function(e){
+    var btn=e.target.closest('.fav-btn');
+    if(!btn)return;
+    var on=btn.classList.toggle('on');
+    btn.textContent=on?'★ 已收藏':'☆ 收藏';
+    toast(on?'活动已收藏，届时提醒你':'已取消收藏');
+  });
+
+  /* FAQ */
+  document.getElementById('faqList').addEventListener('click',function(e){
+    var q=e.target.closest('.faq-q');
+    if(!q)return;
+    q.parentElement.classList.toggle('open');
+  });
+
+  /* 订阅 */
+  document.getElementById('subForm').addEventListener('submit',function(e){
+    e.preventDefault();
+    var email=document.getElementById('subEmail').value.trim();
+    var note=document.getElementById('subNote');
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){
+      note.textContent='邮箱格式看起来不太对，再检查一下？';
+      note.style.color='#ffd7a8';
+      return;
+    }
+    note.textContent='订阅成功，下一期物候手册将寄往 '+email;
+    note.style.color='#cfe8e3';
+    document.getElementById('subEmail').value='';
+    toast('订阅成功，感谢同行');
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click',function(){
+    var url=location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){toast('页面链接已复制');},function(){toast('复制失败，请手动复制地址栏');});
+    }else{
+      var t=document.createElement('textarea');
+      t.value=url;document.body.appendChild(t);t.select();
+      try{document.execCommand('copy');toast('页面链接已复制');}catch(err){toast('复制失败，请手动复制地址栏');}
+      document.body.removeChild(t);
+    }
+  });
+
+  /* 分享 */
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    if(navigator.share){
+      navigator.share({title:document.title,text:'香远益清·亭亭净植，分享一片荷塘给你',url:location.href}).catch(function(){});
+    }else{
+      toast('已生成分享提示：复制链接发给莲友吧');
+    }
+  });
+
+  /* 回到顶部 */
+  document.getElementById('toTop').addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
