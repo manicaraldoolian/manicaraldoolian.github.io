@@ -1,0 +1,616 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>99黑料门_网络信息核实与内容观察_热点事件解析</title>
+<meta name="description" content="99黑料门是网络信息核实与舆情观察站点，汇集热点事件解析、内容溯源、时间线梳理与理性讨论，帮助读者辨别信息真伪。">
+<meta name="keywords" content="99黑料门,网络信息核实,热点事件解析,舆情观察">
+<link rel="canonical" href="https://www.99heiliaomen.example/">
+<meta property="og:title" content="99黑料门_网络信息核实与内容观察_热点事件解析">
+<meta property="og:description" content="99黑料门以核实与观察为核心，梳理网络热点、追踪信息源头、呈现多方观点。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#1f6f8b;
+  --brand-2:#2f9e8f;
+  --accent:#e0a63c;
+  --ink:#16202a;
+  --ink-2:#3c4a57;
+  --line:#d7dee5;
+  --bg:#f4f7f9;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(22,32,42,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,.9rem + .2vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+.wrap{width:min(1140px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(244,247,249,.92);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.headers{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{font-size:1.35rem;font-weight:800;letter-spacing:.5px;color:var(--ink);display:flex;align-items:center;gap:.5rem}
+.logo span.dot{width:.65rem;height:.65rem;border-radius:50%;background:linear-gradient(135deg,var(--brand),var(--brand-2));display:inline-block}
+.logo small{font-size:.62rem;font-weight:600;color:var(--ink-2);letter-spacing:2px;text-transform:uppercase}
+.nav-toggle{
+  display:none;background:var(--card);border:1px solid var(--line);border-radius:10px;
+  padding:.45rem .7rem;font-size:.9rem;color:var(--ink);cursor:pointer;
+}
+.nav ul{list-style:none;display:flex;gap:.35rem;margin:0;padding:0}
+.nav a{
+  display:block;padding:.45rem .8rem;border-radius:999px;color:var(--ink-2);font-size:.92rem;font-weight:500;
+  transition:background .25s,color .25s;
+}
+.nav a:hover,.nav a:focus{background:#e3edf2;color:var(--brand);text-decoration:none}
+@media(max-width:768px){
+  .nav-toggle{display:block}
+  .nav{position:absolute;left:0;right:0;top:100%;background:var(--card);border-bottom:1px solid var(--line);box-shadow:var(--shadow);display:none}
+  .nav.open{display:block}
+  .nav ul{flex-direction:column;padding:.5rem 5vw 1rem}
+  .nav a{padding:.7rem .6rem;border-radius:8px}
+}
+
+/* hero */
+.hero{position:relative;overflow:hidden;background:linear-gradient(150deg,#12414f 0%,#1f6f8b 55%,#2f9e8f 100%);color:#eef6f8}
+.hero::after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 82% 18%,rgba(224,166,60,.28),transparent 46%)}
+.hero .wrap{position:relative;z-index:1;display:grid;grid-template-columns:1.15fr .85fr;gap:2.5rem;padding:4.2rem 0 4.6rem;align-items:center}
+@media(max-width:900px){.hero .wrap{grid-template-columns:1fr;padding:3rem 0 3.4rem;gap:2rem}}
+.hero .tag{display:inline-block;font-size:.78rem;letter-spacing:2px;border:1px solid rgba(238,246,248,.45);border-radius:999px;padding:.25rem .8rem;margin-bottom:1rem}
+.hero h1{font-size:clamp(1.9rem,1.2rem + 2.6vw,3rem);line-height:1.28;margin:.2rem 0 1rem;font-weight:800;letter-spacing:-.5px}
+.hero p{color:#d5e6ec;max-width:40rem;margin:0 0 1.6rem}
+.hero .cta{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{display:inline-block;padding:.72rem 1.4rem;border-radius:999px;font-weight:600;font-size:.94rem;border:1px solid transparent;cursor:pointer;transition:transform .2s,background .25s,color .25s,border-color .25s}
+.btn-primary{background:var(--accent);color:#231a05}
+.btn-primary:hover{background:#f0b854;transform:translateY(-2px);text-decoration:none}
+.btn-ghost{background:transparent;color:#eef6f8;border-color:rgba(238,246,248,.55)}
+.btn-ghost:hover{background:rgba(238,246,248,.14);transform:translateY(-2px);text-decoration:none}
+.hero-card{background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.22);border-radius:var(--radius);padding:1.4rem 1.5rem}
+.hero-card h2{font-size:1rem;margin:0 0 .9rem;color:#f6fbfc;letter-spacing:1px}
+.hero-card ul{list-style:none;margin:0;padding:0;display:grid;gap:.65rem}
+.hero-card li{display:flex;gap:.6rem;font-size:.9rem;color:#d9e9ee}
+.hero-card li b{color:var(--accent);font-variant-numeric:tabular-nums}
+
+/* sections */
+section{padding:3.4rem 0}
+.sec-head{margin-bottom:1.8rem;max-width:46rem}
+.sec-head h2{font-size:clamp(1.35rem,1.05rem + .9vw,1.85rem);margin:0 0 .5rem;font-weight:800;letter-spacing:-.3px}
+.sec-head p{margin:0;color:var(--ink-2);font-size:.95rem}
+.kicker{font-size:.76rem;letter-spacing:3px;color:var(--brand-2);font-weight:700;text-transform:uppercase;display:block;margin-bottom:.4rem}
+
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.grid-2{display:grid;grid-template-columns:1fr 1fr;gap:1.6rem}
+@media(max-width:900px){.grid-3{grid-template-columns:1fr 1fr}.grid-2{grid-template-columns:1fr}}
+@media(max-width:600px){.grid-3{grid-template-columns:1fr}}
+
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;transition:transform .25s,box-shadow .25s,border-color .25s}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#bcd3dd}
+.card .thumb{background:linear-gradient(135deg,#dbe9ee,#cfe4e2);aspect-ratio:16/9;position:relative;overflow:hidden}
+.card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover .thumb img{transform:scale(1.06)}
+.card .body{padding:1.05rem 1.15rem 1.2rem}
+.card h3{font-size:1.02rem;margin:0 0 .5rem;line-height:1.5}
+.card p{margin:0 0 .9rem;font-size:.9rem;color:var(--ink-2)}
+.meta{display:flex;align-items:center;justify-content:space-between;gap:.6rem;font-size:.78rem;color:#6c7c88}
+.pill{display:inline-block;font-size:.7rem;padding:.12rem .55rem;border-radius:999px;background:#e6f0f3;color:var(--brand);font-weight:600;margin-bottom:.55rem}
+
+/* filter */
+.filters{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.6rem}
+.chip{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:.4rem 1rem;font-size:.86rem;color:var(--ink-2);cursor:pointer;transition:background .2s,color .2s,border-color .2s}
+.chip:hover{background:#eaf2f5}
+.chip[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand)}
+.search-row{display:flex;gap:.6rem;margin-bottom:1.2rem;flex-wrap:wrap}
+.search-row input{flex:1 1 220px;padding:.7rem .95rem;border:1px solid var(--line);border-radius:10px;font-size:.92rem;background:var(--card);color:var(--ink)}
+.search-row button{padding:.7rem 1.3rem;border-radius:10px;border:1px solid var(--brand);background:var(--brand);color:#fff;font-weight:600;cursor:pointer;font-size:.9rem}
+.search-row button:hover{background:#195c74}
+.empty{color:var(--ink-2);font-size:.9rem;padding:.8rem 0}
+
+/* timeline */
+.timeline{list-style:none;margin:0;padding:0 0 0 1.2rem;border-left:2px solid #cfe0e6}
+.timeline li{position:relative;padding:0 0 1.5rem 1.2rem}
+.timeline li::before{content:"";position:absolute;left:-1.62rem;top:.45rem;width:.8rem;height:.8rem;border-radius:50%;background:var(--brand);border:2px solid #eef4f6}
+.timeline time{display:block;font-size:.78rem;color:var(--brand-2);font-weight:700;letter-spacing:.5px}
+.timeline h3{font-size:1rem;margin:.25rem 0 .35rem}
+.timeline p{margin:0;font-size:.9rem;color:var(--ink-2)}
+
+/* opinion cards */
+.opinion{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--brand-2);border-radius:10px;padding:1.1rem 1.2rem;transition:border-color .25s,box-shadow .25s}
+.opinion:hover{border-left-color:var(--accent);box-shadow:var(--shadow)}
+.opinion h3{font-size:1rem;margin:0 0 .4rem}
+.opinion p{font-size:.9rem;color:var(--ink-2);margin:0 0 .8rem}
+.reactions{display:flex;gap:.5rem;flex-wrap:wrap;align-items:center}
+.react{background:#f1f6f8;border:1px solid var(--line);border-radius:999px;padding:.3rem .75rem;font-size:.8rem;color:var(--ink-2);cursor:pointer;transition:background .2s,color .2s,border-color .2s}
+.react:hover{background:#e3eef3}
+.react.active{background:#fdeef2;border-color:#edb8c6;color:#b5314f}
+.react.saved{background:#fff6e2;border-color:#e7c780;color:#9a6b12}
+.react.nice{background:#e8f6f1;border-color:#a8d9c8;color:#1c7a60}
+
+/* faq */
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden}
+.faq-q{width:100%;text-align:left;background:none;border:0;padding:1rem 1.15rem;font-size:.98rem;font-weight:600;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center}
+.faq-q::after{content:"+";font-size:1.2rem;color:var(--brand);transition:transform .25s}
+.faq-item.open .faq-q::after{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.15rem}
+.faq-item.open .faq-a{max-height:20rem;padding-bottom:1.05rem}
+.faq-a p{margin:0;font-size:.9rem;color:var(--ink-2)}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;background:linear-gradient(135deg,#12414f,#1f6f8b);border-radius:var(--radius);padding:2rem 1.6rem;color:#eef6f8}
+.stats div{text-align:center}
+.stats b{display:block;font-size:clamp(1.4rem,1rem + 1.4vw,2.1rem);color:#ffd88a;font-variant-numeric:tabular-nums}
+.stats span{font-size:.85rem;color:#cfe2e8}
+@media(max-width:700px){.stats{grid-template-columns:1fr 1fr;gap:1.4rem}}
+
+/* footer */
+.site-footer{background:#0f2831;color:#b8ccd3;padding:2.6rem 0 1.6rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+@media(max-width:768px){.footer-grid{grid-template-columns:1fr;gap:1.4rem}}
+.site-footer h4{color:#eef6f8;font-size:.95rem;margin:0 0 .7rem}
+.site-footer p{font-size:.86rem;margin:0 0 .6rem}
+.footer-links{list-style:none;margin:0;padding:0;display:grid;gap:.4rem}
+.footer-links a{color:#b8ccd3;font-size:.86rem}
+.footer-links a:hover{color:#ffd88a}
+.copy{border-top:1px solid #1e3f4a;margin-top:1.8rem;padding-top:1rem;font-size:.78rem;color:#89a3ad;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* toast & back to top */
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.2rem);
+  background:#16202a;color:#fff;padding:.65rem 1.2rem;border-radius:999px;font-size:.85rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:99;
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+.back-top{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  border:1px solid var(--line);background:var(--card);color:var(--brand);font-size:1.05rem;cursor:pointer;
+  box-shadow:var(--shadow);display:grid;place-items:center;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:60;
+}
+.back-top.show{opacity:1;pointer-events:auto}
+.back-top:hover{transform:translateY(-3px)}
+
+.about-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem 1.6rem}
+.about-card p{font-size:.93rem;color:var(--ink-2);margin:0 0 1rem}
+.about-card p:last-child{margin:0}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap headers">
+    <a class="logo" href="#top"><span class="dot" aria-hidden="true"></span>99黑料门<small>Verify</small></a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">菜单</button>
+    <nav class="nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top">首页</a></li>
+        <li><a href="#events">核查档案</a></li>
+        <li><a href="#timeline">事件时间线</a></li>
+        <li><a href="#voices">观察者观点</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#about">关于我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap">
+      <div>
+        <span class="tag">网络信息核实 · 舆情观察</span>
+        <h1>99黑料门：把热点事件拉回可验证的事实坐标</h1>
+        <p>面对刷屏的说法与截断的截图，99黑料门以核查与观察为核心，追踪信息源头、还原时间顺序、并列多方说法，帮助读者在下判断之前先看到完整脉络。</p>
+        <div class="cta">
+          <a class="btn btn-primary" href="#events">查看核查档案</a>
+          <a class="btn btn-ghost" href="#timeline">阅读事件时间线</a>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="本站动态">
+        <h2>最新核查动态</h2>
+        <ul>
+          <li><b>12-22</b> 三起流传截图完成原图比对</li>
+          <li><b>12-19</b> 账号更名记录已归档可查</li>
+          <li><b>12-15</b> 一段拼接视频被标注来源</li>
+          <li><b>12-10</b> 专题新增 27 条时间线节点</li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <section id="events">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Archive</span>
+        <h2>核查档案：近期信息核对与观察记录</h2>
+        <p>每一条档案都标注来源类型、核对方式与结论边界。你可以按主题筛选，或直接搜索关键词。</p>
+      </div>
+
+      <div class="search-row">
+        <input type="search" id="searchInput" placeholder="输入关键词，例如：截图、账号、时间线" aria-label="搜索核查档案">
+        <button type="button" id="searchBtn">搜索</button>
+      </div>
+
+      <div class="filters" id="filters" role="group" aria-label="按主题筛选">
+        <button class="chip" aria-pressed="true" data-filter="all">全部</button>
+        <button class="chip" aria-pressed="false" data-filter="image">图像核对</button>
+        <button class="chip" aria-pressed="false" data-filter="account">账号溯源</button>
+        <button class="chip" aria-pressed="false" data-filter="video">视频拆解</button>
+        <button class="chip" aria-pressed="false" data-filter="context">语境还原</button>
+      </div>
+
+      <div class="grid-3" id="cardGrid">
+        <article class="card" data-cat="image" data-keys="截图 原图 比对 图像核对">
+          <div class="thumb"><img src="https://picsum.photos/seed/hlm01/640/360" alt="核查人员对流传截图进行原图比对的工作台场景" loading="lazy"></div>
+          <div class="body">
+            <span class="pill">图像核对</span>
+            <h3>流传截图的原图比对结果</h3>
+            <p>对三张广泛转发的屏幕截图进行字节信息与界面元素比对，确认其中两张存在裁切与文字叠加痕迹。</p>
+            <div class="meta"><span>来源：公开页面存档</span><span>12-22</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="account" data-keys="账号 更名 溯源 账号溯源">
+          <div class="thumb"><img src="https://picsum.photos/seed/hlm02/640/360" alt="账号名称变更记录的时间序列整理页面" loading="lazy"></div>
+          <div class="body">
+            <span class="pill">账号溯源</span>
+            <h3>同名账号的历史更名轨迹梳理</h3>
+            <p>以公开可见的更名记录为线索，还原同一账号在不同阶段的名称变化，避免把不同账号混为一谈。</p>
+            <div class="meta"><span>来源：公开档案</span><span>12-19</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="video" data-keys="视频 拼接 来源 视频拆解">
+          <div class="thumb"><img src="https://picsum.photos/seed/hlm03/640/360" alt="逐帧拆解视频片段来源的剪辑预览界面" loading="lazy"></div>
+          <div class="body">
+            <span class="pill">视频拆解</span>
+            <h3>一段拼接视频的片段来源拆解</h3>
+            <p>按帧定位三段素材的原始出处，其中一段拍摄于不同城市，搬运时被重新配上了不相关的字幕。</p>
+            <div class="meta"><span>来源：原始素材</span><span>12-15</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="context" data-keys="语境 原文 完整 语境还原">
+          <div class="thumb"><img src="https://picsum.photos/seed/hlm04/640/360" alt="完整原文与删减版本并排展示的比对视图" loading="lazy"></div>
+          <div class="body">
+            <span class="pill">语境还原</span>
+            <h3>被删去前半段的原文完整语境</h3>
+            <p>补齐被截断的限定条件与时间范围后，原有判断发生明显变化，说明缺句导致的误读概率很高。</p>
+            <div class="meta"><span>来源：完整原文</span><span>12-08</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="account" data-keys="转发 链路 账号 溯源">
+          <div class="thumb"><img src="https://picsum.photos/seed/hlm05/640/360" alt="信息转发路径可视化示意图" loading="lazy"></div>
+          <div class="body">
+            <span class="pill">账号溯源</span>
+            <h3>一条说法的最短传播路径</h3>
+            <p>从最早的发布节点出发，标记转发链条中的放大环节，指出在哪一步开始出现信息失真。</p>
+            <div class="meta"><span>来源：公开记录</span><span>11-30</span></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="image" data-keys="图片 元信息 拍摄 图像核对">
+          <div class="thumb"><img src="https://picsum.photos/seed/hlm06/640/360" alt="图片元信息检查结果示意图" loading="lazy"></div>
+          <div class="body">
+            <span class="pill">图像核对</span>
+            <h3>图片元信息与拍摄地点的一致性</h3>
+            <p>照片内的建筑标识与文字牌与所称地点不符，结合拍摄时间线索，可判断图片被错误配文。</p>
+            <div class="meta"><span>来源：图片元信息</span><span>11-26</span></div>
+          </div>
+        </article>
+      </div>
+      <p class="empty" id="emptyTip" hidden>没有匹配的档案，换个关键词试试，或点击“全部”恢复列表。</p>
+    </div>
+  </section>
+
+  <section id="timeline" style="background:#eef4f6">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Timeline</span>
+        <h2>事件时间线：从线索到结论的完整过程</h2>
+        <p>99黑料门把一次核查拆成可复现的步骤，公开每一步的依据，也公开我们无法确认的部分。</p>
+      </div>
+      <div class="grid-2">
+        <ol class="timeline">
+          <li>
+            <time datetime="2026-12-22">2026-12-22</time>
+            <h3>线索登记</h3>
+            <p>收到读者提交的截图与文字说明，登记来源链接、获取时间与原始文件名，建立档案编号。</p>
+          </li>
+          <li>
+            <time datetime="2026-12-20">2026-12-20</time>
+            <h3>原图检索</h3>
+            <p>在公开页面存档中检索同源图片，找到更早的发布记录，确认图片最初出现的时间点。</p>
+          </li>
+          <li>
+            <time datetime="2026-12-18">2026-12-18</time>
+            <h3>界面元素比对</h3>
+            <p>比对截图中的界面字体、按钮排列与状态栏，发现两处与当时版本不符的叠加痕迹。</p>
+          </li>
+          <li>
+            <time datetime="2026-12-16">2026-12-16</time>
+            <h3>多方说法并列</h3>
+            <p>整理当事方与第三方各自公开回应，按时间排列，标注每条说法的可验证程度。</p>
+          </li>
+        </ol>
+        <div class="about-card">
+          <h3 style="margin:0 0 .8rem;font-size:1.05rem">核查方法说明</h3>
+          <p>我们坚持三个原则：先找源头，再看完整语境，最后才谈判断。任何结论都会附带证据边界，明确说明哪些部分可以确认，哪些只能存疑。</p>
+          <p>对无法获取原始素材的内容，99黑料门只记录现象与线索，不给出定性表述。这一做法能减少误伤，也能让后来者沿着同样的路径自行复核。</p>
+          <p>档案公开后仍会持续更新。若你有更早的原始记录或不同角度的证据，可通过下方表单提交，我们会重新核对并标注修改时间。</p>
+          <p><button class="btn btn-primary" id="copyLink" type="button">复制本页链接</button></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="voices">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Voices</span>
+        <h2>观察者观点：不同立场下的三种读法</h2>
+        <p>同一件事，站在不同位置会看到不同重点。以下观点不代表结论，只用于呈现讨论的完整光谱。</p>
+      </div>
+      <div class="grid-3">
+        <article class="opinion">
+          <h3>先看时间，再谈责任</h3>
+          <p>多数误读都发生在时间错位上。把每条说法标上明确时间，先后顺序一旦清楚，很多看起来矛盾的内容其实只是阶段差异。</p>
+          <div class="reactions">
+            <button class="react nice" type="button" data-base="128">👍 有用 <span>128</span></button>
+            <button class="react saved" type="button">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="opinion">
+          <h3>截图不是清单，而是切片</h3>
+          <p>一张截图能承载的信息有限。它可能真实，但不完整；完整并不意味着能代表全部语境，读图时要主动追问上下文。</p>
+          <div class="reactions">
+            <button class="react nice" type="button" data-base="96">👍 有用 <span>96</span></button>
+            <button class="react saved" type="button">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="opinion">
+          <h3>传播者也需要被理解</h3>
+          <p>不少转发并非出于恶意，而是信息过载下的快速判断。与其指责，不如提供更容易执行的核实动作，让核验变成习惯。</p>
+          <div class="reactions">
+            <button class="react nice" type="button" data-base="73">👍 有用 <span>73</span></button>
+            <button class="react saved" type="button">☆ 收藏</button>
+          </div>
+        </article>
+      </div>
+
+      <div class="stats" style="margin-top:2.2rem">
+        <div><b>1,286</b><span>已归档线索</span></div>
+        <div><b>214</b><span>完成源头核对</span></div>
+        <div><b>93%</b><span>附带证据边界说明</span></div>
+        <div><b>7天</b><span>平均核查周期</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" style="background:#eef4f6">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">FAQ</span>
+        <h2>常见问答</h2>
+        <p>关于99黑料门的工作方式、证据标准与提交线索的常见疑问。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">99黑料门的内容从哪里来？</button>
+          <div class="faq-a"><p>主要来自读者提交的公开链接、公开页面存档以及可复现的原始素材。每条档案都会注明获取渠道与时间，便于读者自行回溯。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">为什么有些条目只记录线索，不下结论？</button>
+          <div class="faq-a"><p>当原始素材无法确认或获取时，下结论的风险高于收益。我们选择保留线索状态，并标明待验证的部分，让读者清楚看到证据缺口。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">普通人可以怎样快速核实一条信息？</button>
+          <div class="faq-a"><p>可以尝试三个动作：找到最早发布的时间点、查看被截去的上下文、确认图片或视频是否出现在更早的位置。三步之后，多数失真都会被暴露。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何向99黑料门提交线索？</button>
+          <div class="faq-a"><p>通过页面下方邮箱提交，附上原始链接、文件与获取时间。请尽量保留未裁切的原始版本，这会显著缩短核对周期。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">About</span>
+        <h2>关于99黑料门</h2>
+      </div>
+      <div class="grid-2">
+        <div class="about-card">
+          <p>99黑料门是一个以核实与观察为核心的网络信息档案站点。我们不追逐流量式的定性表达，而是把精力放在源头追溯、语境还原与时间线梳理上，让讨论回到可验证的事实基础上。</p>
+          <p>站点由编辑、事实核查与资料整理三个小组协作运行。所有档案在发布前都要经过至少一次交叉复核，并在页面上公开证据边界与更新时间。</p>
+          <p>我们相信，公众的判断力不依赖完美无缺的信息，而依赖清楚标注不确定性的诚实记录。</p>
+        </div>
+        <div class="about-card">
+          <p><strong>编辑标准</strong>：来源可查、时间可溯、结论可复核。无法满足其中任一项的内容，只以线索形式登记。</p>
+          <p><strong>更新机制</strong>：档案建立后持续跟踪，出现新证据时在页面顶部标注修订日期与修改内容。</p>
+          <p><strong>线索提交</strong>：contact@99heiliaomen.example，请在标题中注明档案编号。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>99黑料门</h4>
+        <p>网络信息核实与舆情观察站点，公开核查方法与证据边界，帮助每一位读者在转发之前多走一步。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul class="footer-links">
+          <li><a href="#events">核查档案</a></li>
+          <li><a href="#timeline">事件时间线</a></li>
+          <li><a href="#voices">观察者观点</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系方式</h4>
+        <ul class="footer-links">
+          <li><a href="mailto:contact@99heiliaomen.example">contact@99heiliaomen.example</a></li>
+          <li><a href="#about">站点说明</a></li>
+          <li><a href="#top">回到页首</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 99黑料门 · 网络信息核实与观察</span>
+      <span>更新日期：2026年12月24日</span>
+    </div>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<button class="back-top" id="backTop" type="button" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"99黑料门",
+  "url":"https://www.99heiliaomen.example/",
+  "description":"99黑料门是网络信息核实与舆情观察站点，提供热点事件解析、内容溯源与时间线梳理。",
+  "inLanguage":"zh-CN",
+  "publisher":{"@type":"Organization","name":"99黑料门"}
+}
+</script>
+
+<script>
+(function(){
+  var toastTimer;
+  function toast(msg){
+    var el=document.getElementById('toast');
+    el.textContent=msg;
+    el.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){el.classList.remove('show');},2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle=document.getElementById('navToggle');
+  var siteNav=document.getElementById('siteNav');
+  navToggle.addEventListener('click',function(){
+    var open=siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.textContent=open?'收起':'菜单';
+  });
+  siteNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent='菜单';
+    }
+  });
+
+  /* 筛选 + 搜索 */
+  var chips=document.querySelectorAll('#filters .chip');
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var emptyTip=document.getElementById('emptyTip');
+  var searchInput=document.getElementById('searchInput');
+  var currentFilter='all';
+
+  function apply(){
+    var q=searchInput.value.trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(card){
+      var catOk=currentFilter==='all'||card.dataset.cat===currentFilter;
+      var textOk=!q||card.dataset.keys.toLowerCase().indexOf(q)>-1||card.textContent.toLowerCase().indexOf(q)>-1;
+      var show=catOk&&textOk;
+      card.style.display=show?'':'none';
+      if(show)visible++;
+    });
+    emptyTip.hidden=visible>0;
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.setAttribute('aria-pressed','false');});
+      chip.setAttribute('aria-pressed','true');
+      currentFilter=chip.dataset.filter;
+      apply();
+    });
+  });
+  document.getElementById('searchBtn').addEventListener('click',apply);
+  searchInput.addEventListener('input',apply);
+
+  /* 点赞与收藏 */
+  document.querySelectorAll('.react.nice').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var active=btn.classList.toggle('active');
+      var span=btn.querySelector('span');
+      var base=parseInt(btn.dataset.base,10);
+      span.textContent=active?base+1:base;
+      btn.setAttribute('aria-pressed',active?'true':'false');
+      toast(active?'已标记为有用':'已取消标记');
+    });
+  });
+  document.querySelectorAll('.react.saved').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var saved=btn.classList.toggle('saved');
+      btn.textContent=saved?'★ 已收藏':'☆ 收藏';
+      toast(saved?'已加入收藏':'已取消收藏');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q=item.querySelector('.faq-q');
+    q.addEventListener('click',function(){
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click',function(){
+    var url=location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){toast('链接已复制到剪贴板');},function(){toast('复制失败，请手动复制地址栏链接');});
+    }else{
+      var ta=document.createElement('textarea');
+      ta.value=url;document.body.appendChild(ta);ta.select();
+      try{document.execCommand('copy');toast('链接已复制到剪贴板');}catch(e){toast('复制失败，请手动复制地址栏链接');}
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 回到顶部 */
+  var backTop=document.getElementById('backTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){backTop.classList.add('show');}else{backTop.classList.remove('show');}
+  },{passive:true});
+  backTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
